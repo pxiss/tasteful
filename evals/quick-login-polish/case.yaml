@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: quick-login-polish
+expected_outcome: |
+  Quick mode: the existing login.html is restyled in place (same fields and behaviour) removing the AI tics (purple gradient, glass, emoji, eyebrow, tiny text, transition all, outline none) with proper focus, states and contrast.
+context:
+  scaffold_script: place-files.sh

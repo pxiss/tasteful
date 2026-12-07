@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: dev-blog-home
+expected_outcome: |
+  The home page of a developer's personal blog with editorial typography, comfortable measure, real-sounding posts, code-aware styling and a recognisable signature.

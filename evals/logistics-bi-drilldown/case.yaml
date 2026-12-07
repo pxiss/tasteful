@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: logistics-bi-drilldown
+expected_outcome: |
+  A product-grade BI panel for a logistics operation with global filters, compare-to period, drill-down from charts or rows into detail, realistic data, tabular numbers, and loading/empty/error states.

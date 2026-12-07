@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: creative-fashion-launch
+expected_outcome: |
+  A launch site for a conceptual fashion collection in creative mode: real-time 3D or particles with a narrative role, GSAP scroll choreography, real licensed fashion photography curated to one art direction, legible content, reduced-motion fallback, performance-aware loading.

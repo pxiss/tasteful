@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+    .card { background: rgba(255,255,255,0.15); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.3); border-radius: 16px; padding: 40px; width: 380px; box-shadow: 0 0 40px rgba(118,75,162,0.6); }
+    .eyebrow { font-size: 11px; text-transform: uppercase; letter-spacing: 0.15em; color: #e0d4ff; margin-bottom: 8px; }
+    h1 { color: white; font-size: 28px; margin-bottom: 8px; }
+    p.sub { color: #e0d4ff; font-size: 14px; margin-bottom: 24px; }
+    label { display: block; color: white; font-size: 13px; margin-bottom: 6px; }
+    input { width: 100%; padding: 12px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.4); background: rgba(255,255,255,0.2); color: white; margin-bottom: 16px; outline: none; transition: all 0.3s ease; }
+    button { width: 100%; padding: 14px; border: none; border-radius: 8px; background: linear-gradient(90deg, #8b5cf6, #3b82f6); color: white; font-weight: 600; cursor: pointer; transition: all 0.3s ease; }
+    button:hover { transform: translateY(-2px); box-shadow: 0 0 20px rgba(139,92,246,0.8); }
+    .links { display: flex; justify-content: space-between; margin-top: 16px; font-size: 11px; }
+    .links a { color: #e0d4ff; text-decoration: none; }
+    .footer-note { text-align: center; color: #e0d4ff; font-size: 10px; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="eyebrow">Bem-vindo de volta</div>
+    <h1>Entrar 🚀</h1>
+    <p class="sub">Acesse sua conta para continuar sua jornada ✨</p>
+    <label>Email</label>
+    <input type="email" placeholder="seu@email.com">
+    <label>Senha</label>
+    <input type="password" placeholder="••••••••">
+    <button>Entrar</button>
+    <div class="links"><a href="#">Esqueceu a senha?</a><a href="#">Criar conta</a></div>
+    <div class="footer-note">🔒 Seus dados estão seguros · Criptografia de ponta a ponta</div>
+  </div>
+</body>
+</html>

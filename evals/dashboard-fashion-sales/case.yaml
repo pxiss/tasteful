@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: dashboard-fashion-sales
+expected_outcome: |
+  A sales metrics dashboard for a clothing store with a clear KPI hierarchy, charts chosen by question, filters and comparison with the previous period, realistic demo data with seasonality, all states designed.
