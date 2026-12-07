@@ -6,7 +6,7 @@ tokens first, screenshot-based QA after every change and an anti-vibe-coding rev
 ## Install
 
 ```bash
-git clone https://github.com/OWNER/tasteful ~/.claude/skills/tasteful
+git clone https://github.com/pxiss/tasteful ~/.claude/skills/tasteful
 cd ~/.claude/skills/tasteful && npm install   # playwright-core only (~8 MB); uses your installed Chrome
 ```
 
