@@ -1,0 +1,33 @@
+# Dependencies: `npm install` recreates them (playwright-core only)
+node_modules/
+
+# Reference captures: screenshots of third-party sites are not ours to redistribute, and they weigh ~150 MB.
+# The written analyses and measured tokens stay; `scripts/capture.mjs <url> --id <id>` regenerates the images.
+library/captures/**/*.png
+library/captures/**/*.jpg
+library/captures/**/*.jpeg
+library/captures/**/*.webp
+library/captures/**/*.avif
+library/captures/**/*.gif
+library/captures/**/*.mp4
+library/captures/**/*.webm
+library/captures/**/frames/
+library/captures/*.log
+
+# Output the scripts write when run inside the skill folder
+qa/
+**/qa/
+*.log
+
+# Secrets (photo-search keys are read from the environment, never from files)
+.env
+.env.*
+*.pem
+*.key
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
