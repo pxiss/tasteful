@@ -1,0 +1,226 @@
+# Tasteful reference bank.
+# Each entry is analysed with the 15 axes of references/analysis-parameters.md (captures/<id>/analysis.md)
+# and has extracted tokens (captures/<id>/tokens.md). Recapture when captured_at is older than 90 days.
+# Vibe axes are 1–5: expressive (sober 1 ↔ expressive 5), dense (airy 1 ↔ dense 5), warm (cold 1 ↔ warm 5),
+# experimental (classic 1 ↔ experimental 5), animated (still 1 ↔ animated 5).
+# `tier: bar` = the user's standard of excellence. Nothing the skill ships should look below these.
+
+- id: linear
+  url: https://linear.app/
+  tier: bar
+  surface: [landing, app-system, dashboard]
+  tags: [dark, dense, product-as-hero, two-tone-heading, mono-metadata, subtle-motion, full-width]
+  vibe: { expressive: 2, dense: 4, warm: 1, experimental: 2, animated: 3 }
+  learn_from: "The real product rebuilt in HTML as the page; two greys at the same size instead of a subtitle; 96% width use; density inside objects, air around them."
+  signature_moves: ["live product UI at full fidelity as hero and chapters", "two-tone heading (white + grey, same size)"]
+  avoid_copying: ["their UI and illustrations", "logo", "copy"]
+  captured_at: 2026-11-19
+  capture_dir: captures/linear/
+
+- id: lusion
+  url: https://lusion.co/
+  tier: bar
+  surface: [landing, creative-artistic]
+  tags: [light, webgl, physics, scroll-drawn-line, one-accent-hue, framed-stage, single-family]
+  vibe: { expressive: 5, dense: 2, warm: 2, experimental: 5, animated: 5 }
+  learn_from: "One fixed WebGL canvas for the page; studio materials; cursor physics with a gravity centre; a 2D beam drawn by scroll that threads sections; one accent hue shared by 3D, 2D and UI."
+  signature_moves: ["hero pieces gathered by gravity and scattered by the cursor", "scroll-drawn ultramarine beam"]
+  avoid_copying: ["shaders, textures and models", "PLAY REEL treatment", "copy"]
+  captured_at: 2026-11-19
+  capture_dir: captures/lusion/
+  note: "Main reference of the seed project; see its lessons in references/standard.md."
+
+- id: dna-capital
+  url: https://dnacapital.com/pt
+  tier: bar
+  surface: [landing]
+  tags: [dark, webgl-particles, hdr-bloom, chromatic-aberration, grain, light-serif, numbers-as-heroes, institutional]
+  vibe: { expressive: 3, dense: 1, warm: 2, experimental: 3, animated: 4 }
+  learn_from: "A single persistent particle object transforms through the page; HDR points feed bloom; radial chromatic aberration, grain and vignette; one number per chapter in a thin ring; light serif on night."
+  signature_moves: ["particle ribbon that stays on stage and morphs with scroll"]
+  avoid_copying: ["the helix logo", "the ribbon shape itself", "copy (it uses release vocabulary)"]
+  captured_at: 2026-11-19
+  capture_dir: captures/dna-capital/
+
+- id: volkhe
+  url: https://volkhe.com.br/
+  tier: bar
+  surface: [landing]
+  tags: [dark-wine, paper-bands, still-life-objects, serif-voice-line, strike-through-rewrite, instruments, gsap, lenis]
+  vibe: { expressive: 3, dense: 2, warm: 4, experimental: 2, animated: 3 }
+  learn_from: "Abstract services become photographed symbolic objects; 'wrong version' struck out above the right one; metrics as small instruments; one easing curve; serif reserved for the brand's voice."
+  signature_moves: ["symbolic still-life objects per service", "strike-through from→to rewrites"]
+  avoid_copying: ["the objects and photos", "the triangle mark", "copy"]
+  captured_at: 2026-11-19
+  capture_dir: captures/volkhe/
+  note: "Built by the user."
+
+- id: parse-bot
+  url: https://parse.bot/
+  tier: bar
+  surface: [landing, app-system]
+  tags: [light, bitmap-serif-display, mono-body, 1-bit-dither, technical-document, live-demo, one-green]
+  vibe: { expressive: 4, dense: 3, warm: 2, experimental: 4, animated: 3 }
+  learn_from: "One typographic bet (pixel serif display + mono body) obeyed by the whole system: labels, buttons, illustration; side-by-side live demo instead of claims; bold keywords inside running mono text."
+  signature_moves: ["PP Mondwest headlines over JetBrains Mono body", "dithered 1-bit globe"]
+  avoid_copying: ["the globe", "its eyebrows and em dashes", "copy"]
+  captured_at: 2026-11-19
+  capture_dir: captures/parse-bot/
+
+- id: raycast
+  url: https://www.raycast.com/
+  tier: bar
+  surface: [landing, app-system]
+  tags: [dark, tactile-ui, layered-shadows, keycaps, brand-colour-field, isometric-blueprint, app-colours]
+  vibe: { expressive: 3, dense: 3, warm: 2, experimental: 3, animated: 3 }
+  learn_from: "Controls that feel physical through 4–5 stacked shadows; one saturated brand field framing a neutral page (hero and footer); integrations wear their own colours; tall 224px pauses."
+  signature_moves: ["CSS keycaps that press out shortcuts", "red glass slats hero render"]
+  avoid_copying: ["renders and keyboard", "app screenshots", "copy"]
+  captured_at: 2026-11-19
+  capture_dir: captures/raycast/
+
+- id: mercury
+  url: https://mercury.com/
+  tier: bar
+  surface: [landing, app-system, dashboard]
+  tags: [night-blue, cinematic-photo, camera-into-product, custom-type, clay-renders, calm, pause-controls]
+  vibe: { expressive: 2, dense: 2, warm: 3, experimental: 2, animated: 3 }
+  learn_from: "A single art-directed photograph that becomes the product through a scroll camera move; a second quieter image language (white clay renders); one indigo for primary actions only; pause control on every loop."
+  signature_moves: ["scroll push from landscape photo into the laptop screen with the live dashboard"]
+  avoid_copying: ["the photograph and renders", "Arcadia (proprietary)", "copy"]
+  captured_at: 2026-11-19
+  capture_dir: captures/mercury/
+
+- id: kanastra
+  url: https://kanastra.com.br/
+  tier: bar
+  surface: [landing]
+  tags: [fintech-br]
+  vibe: { expressive: 3, dense: 3, warm: 2, experimental: 2, animated: 3 }
+  learn_from: "Pending: robots.txt disallows automated capture. Analyse from user-provided screenshots."
+  signature_moves: []
+  avoid_copying: ["logo", "copy"]
+  captured_at: null
+  capture_dir: captures/kanastra/
+
+- id: pentagram
+  url: https://www.pentagram.com/
+  tier: bar
+  surface: [landing, blog-editorial, creative-artistic]
+  tags: [light, single-family, neutral-chrome, work-is-the-colour, edge-to-edge-grid, sentence-filter]
+  vibe: { expressive: 2, dense: 4, warm: 2, experimental: 2, animated: 2 }
+  learn_from: "Neutral chrome so content carries all colour; one typeface in five sizes; navigation as a sentence with slots ('We design ___ for ___'); 12px gutters, images edge to edge."
+  signature_moves: ["floating 'We design [X] for [Y]' sentence filter"]
+  avoid_copying: ["project images", "logo", "copy"]
+  captured_at: 2026-11-19
+  capture_dir: captures/pentagram/
+
+- id: locomotive
+  url: https://locomotive.ca/en
+  tier: bar
+  surface: [landing, creative-artistic, blog-editorial]
+  tags: [black-white, condensed-serif-display, glyphs-inline, image-in-text, poster-lists, lenis, text-scramble]
+  vibe: { expressive: 5, dense: 3, warm: 2, experimental: 5, animated: 4 }
+  learn_from: "Typography as the whole system; lists as posters (without their rules: separator lines are vetoed); pictograms and images set inline as letters; comma-separated nav reads as voice."
+  signature_moves: ["pictogram-laden address set in giant condensed serif", "project image slotted between words of a list item"]
+  avoid_copying: ["PP Locomotive New (custom)", "their pictograms", "copy"]
+  captured_at: 2026-11-19
+  capture_dir: captures/locomotive/
+
+- id: basement
+  url: https://basement.studio/
+  tier: bar
+  surface: [landing, creative-artistic]
+  tags: [black, explorable-3d-scene, tight-leading, superscript-counts, human-machine-toggle, one-orange, giant-wordmark-footer]
+  vibe: { expressive: 5, dense: 3, warm: 2, experimental: 5, animated: 4 }
+  learn_from: "When the brand is a place, build the place in real-time 3D; keep everything around the showpiece plain; display leading 0.89 and −0.04em tracking; counts as superscripts in nav."
+  signature_moves: ["explorable 3D studio as hero", "HUMAN / MACHINE toggle"]
+  avoid_copying: ["the scene and its objects", "logo wall", "copy"]
+  captured_at: 2026-11-19
+  capture_dir: captures/basement/
+
+- id: aesop
+  url: https://www.aesop.com/
+  tier: bar
+  surface: [ecommerce, blog-editorial, landing]
+  tags: [warm-paper, humanist-display, art-directed-photography, square-ui, literary-voice, calm-centred]
+  vibe: { expressive: 2, dense: 2, warm: 5, experimental: 1, animated: 1 }
+  learn_from: "All photography graded to one warm, natural-light language; square quiet UI; a humanist display face set small; literary content inside commerce."
+  signature_moves: ["shop that reads like a bookshop: Library, quotes, still-life product photography"]
+  avoid_copying: ["photos and products", "Zapf Humanist / Suisse (licensed)", "copy"]
+  captured_at: 2026-11-19
+  capture_dir: captures/aesop/
+
+# --- extended: found by web research on 2026-11-21 (first-look.md §5), captured and judged by eye ---
+- id: igloo
+  name: Igloo Inc
+  url: https://igloo.inc
+  tier: extended
+  tags: [creative, 3d, continuous-camera, annotation]
+  why: "Awwwards SOTY 2024. One continuous 3D camera journey (igloo, fog, ice shards) with HUD labels on leader lines."
+  captured_at: 2026-11-21
+
+- id: immersive-garden
+  name: Immersive Garden
+  url: https://immersive-g.com
+  tier: extended
+  tags: [studio, material-world, parallax, serif]
+  why: "Awwwards Agency of the Year 2025. A single plaster bas-relief as the whole ground; light serif; project images floating over it with parallax."
+  captured_at: 2026-11-21
+
+- id: cursor
+  name: Cursor
+  url: https://www.cursor.com
+  tier: extended
+  tags: [dev-tool, product-on-art, warm-paper]
+  why: "AI dev tool. Warm paper; the product window framed on fine-art landscape paintings; quotes grid; changelog."
+  captured_at: 2026-11-21
+
+- id: resend
+  name: Resend
+  url: https://resend.com
+  tier: extended
+  tags: [dev-tool, dark, serif, rendered-object]
+  why: "Dev tool. Black, editorial serif display, one rendered 3D object per chapter, real code and product UI."
+  captured_at: 2026-11-21
+
+- id: stripe
+  name: Stripe
+  url: https://stripe.com
+  tier: extended
+  tags: [product, bento, numbers]
+  why: "Product UI bento cards, numbers row, customer stories with photos. Its gradient ribbon is its identity: never borrow it."
+  captured_at: 2026-11-21
+
+- id: family
+  name: Family
+  url: https://family.co
+  tier: extended
+  tags: [consumer, playful, illustration]
+  why: "Playful consumer crypto wallet: illustrated mascots, phone UIs, bouncy motion."
+  captured_at: 2026-11-21
+
+- id: framer
+  name: Framer
+  url: https://www.framer.com
+  tier: extended
+  tags: [design-tool, dark, image-wheel, product-canvas]
+  why: "Design tool. Dark canvas UI at scale, a 3D image wheel of cards, agent chat beside the canvas."
+  captured_at: 2026-11-21
+
+- id: scout-motors
+  name: Scout Motors
+  url: https://www.scoutmotors.com
+  tier: extended
+  tags: [automotive, film, cards-orbiting-type, then-now]
+  why: "Awwwards E-commerce of the Year 2025. Full-bleed film; archive cards orbiting a giant headline; past in grey, present in colour."
+  captured_at: 2026-11-21
+
+- id: vercel
+  name: Vercel
+  url: https://vercel.com
+  tier: extended
+  tags: [dev-tool, minimal, customer-product-windows]
+  why: "Near-white, one black triangle as hero object, customers' products as windows inside each chapter."
+  captured_at: 2026-11-21
+
